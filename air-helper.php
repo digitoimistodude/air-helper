@@ -3,7 +3,7 @@
  * Plugin Name: Air helper
  * Plugin URI: https://github.com/digitoimistodude/air-helper
  * Description: Plugin provides helpful functions and modifications for WordPress projects.
- * Version: 4.0.0
+ * Version: 4.0.1
  * Author: Digitoimisto Dude Oy
  * Author URI: https://www.dude.fi
  * Requires at least: 5.5
@@ -28,9 +28,9 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @return integer current version of plugin
  */
 function air_helper_version() {
-  // Version: 4.0.0
-  // 5 integers, e. g. 4.0.0 -> 40000
-  return 40000;
+  // Version: 4.0.1
+  // 5 integers, e. g. 4.0.1 -> 40001
+  return 40001;
 } // end air_helper_version
 
 /**

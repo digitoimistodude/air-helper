@@ -1,3 +1,7 @@
+### 4.0.1: 2026-12-09
+
+* Disable WordPress 7.2 random post redirect, Ref: DEV-3347
+
 ### 4.0.0: 2026-11-25
 
 * Move care plan features to upkeep, Ref: DEV-2854

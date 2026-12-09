@@ -240,6 +240,7 @@ Features for sites in Dude's care plan (support beacon, news widget, update hidi
 * Strip unwanted html tags from titles.
 * Add support for correct UTF8 orderby for post_title and term name (äöå).
 * Add instant.page just-in-time preloading script to footer.
+* Disable the WordPress 7.2 random post redirect (`/random/`, `?random`). Turn back on with `remove_filter( 'wp_enable_random_content_redirect', '__return_false' )` and flush the rewrite rules.
 
 ## Installing
 
